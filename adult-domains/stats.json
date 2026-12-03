@@ -1,0 +1,45 @@
+{
+ "sources": {
+  "ut1_adult": {
+   "sha256": "1cb2e1bbe9bb27dc9f5d1918170631d5cb0d04b6365c87fb1c17bdedda2ead84",
+   "valid_hosts": 4590349,
+   "rejected_lines": 8942,
+   "after_parent_dedup": 4590224,
+   "licence": "CC BY-SA 4.0"
+  },
+  "ipfire_porn": {
+   "sha256": "9ec6827bd404d321c4ad100d9ef84f25ee7d1b470086d81fe8251c06817b356e",
+   "valid_hosts": 234005,
+   "rejected_lines": 5,
+   "after_parent_dedup": 233820,
+   "licence": "CC BY-SA 4.0"
+  },
+  "majestic_million_test_only": {
+   "sha256": "db29a2391c3aedf461ed927a1917b76c6465a1d84bfcb0b53ec7ceaeb5dce548",
+   "hosts": 1000000,
+   "licence": "CC BY 3.0",
+   "shipped": false
+  }
+ },
+ "shipped_entries": 1731105,
+ "strong_entries": 1595152,
+ "weak_entries": 135953,
+ "hash_collisions": 0,
+ "strong_bin_bytes": 12761228,
+ "weak_bin_bytes": 1087636,
+ "majestic_filtered_sites": 950000,
+ "popular_blocked_kept_corroborated": 3460,
+ "popular_held_back_for_review": 1813,
+ "held_out_sites": 50000,
+ "held_out_hits": 276,
+ "held_out_hits_without_adult_name": 204,
+ "held_out_upper_bound_false_block_rate": 0.00408,
+ "held_out_offset": 17,
+ "held_out_strong_hits": 72,
+ "held_out_strong_hits_without_adult_name": 0,
+ "held_out_strong_upper_bound_false_block_rate": 0.0,
+ "cross_source_recall": {
+  "ut1_blocks_share_of_ipfire": 0.3908,
+  "ipfire_blocks_share_of_ut1": 0.0204
+ }
+}
